@@ -5,9 +5,13 @@ app = FastAPI(title="AI Status App")
 
 @app.get("/health")
 def health() -> dict[str, str]:
-    return {"status": "ok"}
+    return {"status": "Ok"}
 
 
 @app.get("/")
 def home() -> dict[str, str]:
     return {"message": "Hello from my DevOps project"}
+
+@app.get("/version")
+def version() -> dict[str, str]:
+    return {"version": "0.1.0"}
